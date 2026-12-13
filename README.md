@@ -116,7 +116,7 @@ sequenceDiagram
     T->>S: inbound mu-law frames (Media Stream)
     S->>D: forward audio
     D->>S: transcript + endpoint (turn complete)
-    Note over S: drop echo of the agent's own audio;<br/>one barge-in per utterance
+    Note over S: drop echo of the agent's own audio<br/>one barge-in per utterance
     S->>L: transcript so far + system prompt
     L-->>S: text tokens (streamed)
     Note over S: aggregate into sentences
